@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BoomHammer — Server Comeback Event</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 10px #00eaff; }
+    50% { box-shadow: 0 0 25px #00eaff; }
+    100% { box-shadow: 0 0 10px #00eaff; }
+}
+
+@keyframes titleWave {
+    0% { letter-spacing: 2px; }
+    50% { letter-spacing: 6px; }
+    100% { letter-spacing: 2px; }
+}
+
+header {
+    padding: 50px 20px;
+    animation: fadeUp 1.2s ease-out;
+}
+
+h1 {
+    font-size: 44px;
+    animation: titleWave 3s infinite;
+}
+
+h2 {
+    color: #00eaff;
+}
+
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 12px;
+    animation: fadeUp 1.4s ease-out;
+}
+
+ul {
+    text-align: left;
+    max-width: 420px;
+    margin: auto;
+}
+
+li {
+    margin: 12px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 32px;
+    background: #00eaff;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    animation: glow 2s infinite;
+    transition: transform 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    padding: 25px;
+    font-size: 14px;
+    opacity: 0.75;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BoomHammer</h1>
+    <h2>🚀 Server Comeback Event</h2>
+    <p>Let’s bring the server back to life!</p>
+</header>
+
+<section>
+    <h2>📅 Event Info</h2>
+    <p><strong>Date:</strong> April 29, 2026</p>
+    <p><strong>Time:</strong> To Be Announced</p>
+</section>
+
+<section>
+    <h2>🎯 What’s Happening?</h2>
+    <ul>
+        <li>💬 Chat Revival & new friends</li>
+        <li>🎮 Mini Games</li>
+        <li>🧠 Quizzes & fun questions</li>
+        <li>😂 Memes and chaos</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🏆 Rewards</h2>
+    <ul>
+        <li>⭐ Special role: <b>Comeback Member</b></li>
+        <li>📢 Server shoutout</li>
+        <li>🎁 Bonus rewards</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🔗 Join Us</h2>
+    <p>Everyone is welcome — old and new members!</p>
+    <a class="btn" href="https://discord.gg/Wzqk5Q9VHN" target="_blank">
+        Join BoomHammer Discord
+    </a>
+</section>
+
+<footer>
+    © 2026 BoomHammer | Community Event
+</footer>
+
+</body>
+</html>
